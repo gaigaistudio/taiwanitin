@@ -90,7 +90,7 @@ Certified Acceptance Agent（CAA，認證受理代理人）是 IRS 授權的專�
 - ✅ 提供視訊驗證
 - ✅ 含 W-7 + 1040-NR 全套文件
 
-[👉 點此前往 Fiverr 店鋪](https://bit.ly/49XSlfM)
+[👉 點此前往 Fiverr 店鋪]([https://bit.ly/49XSlfM](https://go.fiverr.com/visit/?bta=162622&brand=fiverrmarketplace&landingPage=https%253A%252F%252Fwww.fiverr.com%252Fcaaitin_com%252Fapply-itin-number-for-your-as-irs-caa%253Fcontext_referrer%253Dsearch_gigs%2526source%253Dtop-bar%2526ref_ctx_id%253D0327dc3575634dc8bc77f3cb61261ce4%2526pckg_id%253D1%2526pos%253D2%2526context_type%253Dauto%2526funnel%253D0327dc3575634dc8bc77f3cb61261ce4%2526imp_id%253D040a271e-8813-4852-a8ec-38ed0f9615b4%2526ad_key%253D3430c006-3302-4565-82ec-5d6a94ca3425))
 
 #### Theshstudio
 
@@ -102,7 +102,7 @@ Certified Acceptance Agent（CAA，認證受理代理人）是 IRS 授權的專�
 - ✅ 平均 3–4 個月完成
 - ✅ 提供後續報稅諮詢
 
-[👉 點此前往 Fiverr 店鋪](https://bit.ly/3LSv05Y)
+[👉 點此前往 Fiverr 店鋪]([https://bit.ly/3LSv05Y](https://go.fiverr.com/visit/?bta=162622&brand=fiverrmarketplace&landingPage=https%253A%252F%252Fwww.fiverr.com%252Ftheshstudio%252Fhelp-you-apply-itin%253Fcontext_referrer%253Dsearch_gigs%2526source%253Dtop-bar%2526ref_ctx_id%253D0327dc3575634dc8bc77f3cb61261ce4%2526pckg_id%253D1%2526pos%253D6%2526context_type%253Dauto%2526funnel%253D0327dc3575634dc8bc77f3cb61261ce4%2526imp_id%253Dfb6c0ec5-5955-46e2-8d6f-33740d2d20d2))
 
 ---
 
